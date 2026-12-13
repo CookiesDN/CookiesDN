@@ -10,4 +10,4 @@
 
 <img src="photopea-poster.webp" alt="Mind-Map Bootcamp &amp; Hackathon poster" width="49.3%" /> <a href="https://www.behance.net/gallery/238503761/ilcion-retro-futuristic-typography-design"><img src="ilcion-sketch.webp" alt="ilcion retro-futuristic typography (Behance)" width="49.3%" /></a>
 
-<img src="stack.svg" alt="Stack: C++, C#, Java, Python, Figma, Photoshop, Lightroom, Ableton Live, FL Studio, DaVinci Resolve" width="100%" />
+<img src="stack.svg" alt="Stack: C++, C#, Java, Python, Figma, Photoshop, Lightroom, Ableton Live, FL Studio, DaVinci Resolve, Gemini, Antigravity, Claude, Claude Code" width="100%" />
